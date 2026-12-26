@@ -20,7 +20,7 @@
 		<junit.version>4.11</junit.version>
 		<log4j.version>1.2.17</log4j.version>
 		<sonar.host.url>https://sonarcloud.io/</sonar.host.url>
-		<sonar.login>3e568770c8e0d5bf9964dfe6fa7f198f68595e54b</sonar.login>
+		<sonar.login>e1f7e142d035d3f3071c37e37ad2ac629e8b7c40</sonar.login>
 		<sonar.organization>snehabanajawad</sonar.organization>
 		<sonar.projectKey>snehabanajawad_Maven-Web-Application</sonar.projectKey>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
